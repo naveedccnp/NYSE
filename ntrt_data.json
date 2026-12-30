@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-09-30",
-    "scanned_at": "2026-09-30T18:30:04.390571Z",
-    "market": "US",
-    "total_earnings": 0,
-    "total_screened": 0,
-    "pre_post_movers_count": 0,
-    "candidates": []
-  },
-  {
     "date": "2026-10-01",
     "scanned_at": "2026-10-01T18:57:39.340048Z",
     "market": "US",
@@ -533,6 +524,15 @@
   {
     "date": "2026-12-29",
     "scanned_at": "2026-12-29T20:54:08.916428Z",
+    "market": "US",
+    "total_earnings": 0,
+    "total_screened": 0,
+    "pre_post_movers_count": 0,
+    "candidates": []
+  },
+  {
+    "date": "2026-12-30",
+    "scanned_at": "2026-12-30T02:05:57.228351Z",
     "market": "US",
     "total_earnings": 0,
     "total_screened": 0,
